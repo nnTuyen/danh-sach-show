@@ -36,12 +36,13 @@
       }
     ],
     "chineseWatchUrl": "https://www.youtube.com/watch?v=GxmW7d0ERp4",
-    "detailNotes": "Nam:\nIn Joong, Sinh viên đại học, đồng thời làm nhân viên cửa hàng quần áo.\nJin Sung, Đang theo học ngành Khoa học và Kỹ thuật Vật liệu tại Đại học Hàn Quốc.\nDong Su, Vận hành máy móc hạng nặng, đồng thời cùng gia đình điều hành trang trại chăn nuôi bò.\nJi Hwan, Sinh viên đại học, chuyên ngành Giáo dục Thể chất.\n\nNữ:\nMin-seo, Huấn luyện viên Barre.\nYe In, Bác sĩ Y học cổ truyền Hàn Quốc.\nJwa Hyeon, Giảng viên dạy học trực tuyến.\nYu Ra, Sinh viên ngành Nha khoa.",
+    "detailNotes": "Nam:\nIn Joong, Sinh viên đại học, đồng thời làm nhân viên cửa hàng quần áo.\nJin Sung, Đang theo học ngành Khoa học và Kỹ thuật Vật liệu tại Đại học Hàn Quốc.\nDong Su, Vận hành máy móc hạng nặng, đồng thời cùng gia đình điều hành trang trại chăn nuôi bò.\nJi Hwan, Sinh viên đại học, chuyên ngành Giáo dục Thể chất.\nYu Ho, Kỹ sư hàng không vũ trụ.\n\nNữ:\nMin-seo, Huấn luyện viên Barre.\nYe In, Bác sĩ Y học cổ truyền Hàn Quốc.\nJwa Hyeon, Giảng viên dạy học trực tuyến.\nYu Ra, Sinh viên ngành Nha khoa.\nSeo Young, Phát thanh viên tự do.",
     "description": "Một chương trình thực tế về tình yêu, nơi các anh chị em cùng nhau giúp đỡ và tìm kiếm bạn đời cho nhau.",
     "tags": [
       "normal"
     ],
-    "id": "chuyen-tinh-anh-chi-em-toi-s2"
+    "id": "chuyen-tinh-anh-chi-em-toi-s2",
+    "hotOrder": 1
   },
   {
     "vietnamese": "러브캐처2",
@@ -110,10 +111,6 @@
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-116.jpg",
     "vietnameseWatchUrls": [
       {
-        "label": "Sub chuẩn",
-        "url": "https://mintplay-vn.vercel.app/video/when-our-kids-fall-in-love-3-vietsub-tap-1?playlist=when-our-kids-fall-in-love-3-vietsub"
-      },
-      {
         "label": "Auto sub",
         "url": "https://dailymotion.com/playlist/xe8652"
       },
@@ -126,7 +123,7 @@
         "url": "https://ok.ru/video/c76371467"
       }
     ],
-    "vietnameseWatchUrl": "https://mintplay-vn.vercel.app/video/when-our-kids-fall-in-love-3-vietsub-tap-1?playlist=when-our-kids-fall-in-love-3-vietsub",
+    "vietnameseWatchUrl": "https://dailymotion.com/playlist/xe8652",
     "chineseWatchUrls": [
       {
         "label": "Trailer",
@@ -139,7 +136,8 @@
     "tags": [
       "normal"
     ],
-    "id": "con-toi-hen-ho-s3"
+    "id": "con-toi-hen-ho-s3",
+    "hotOrder": 2
   },
   {
     "vietnamese": "Bản Tình Ca Dành Cho Em S3",
@@ -162,12 +160,12 @@
         "url": "https://bili.im/4CEl9fy"
       },
       {
-        "label": "Sub + Thuyết minh",
-        "url": "https://www.bilibili.tv/vi/video/4801283860470784"
-      },
-      {
         "label": "Multi sub",
         "url": "https://w.mgtv.com/b/912960/24700840.html"
+      },
+      {
+        "label": "Chậm thì bật 1111",
+        "url": "https://ok.ru/video/c77395467"
       }
     ],
     "vietnameseWatchUrl": "https://dzen.ru/suite/9be72799-4b58-4a3d-bc27-b55ff983e3ee?share_to=link",
@@ -321,7 +319,7 @@
     ],
     "vietnameseWatchUrl": "https://www.bilibili.tv/vi/video/4800351518202880",
     "id": "nguoi-yeu-mot-nua-than-thuoc-s5",
-    "hotOrder": 2
+    "hotOrder": 4
   },
   {
     "chinese": "心动的信号9",
@@ -374,7 +372,7 @@
     ],
     "vietnameseWatchUrl": "https://rumble.com/playlists/cjuaI6B46zo",
     "id": "tin-hieu-con-tim-s9",
-    "hotOrder": 1
+    "hotOrder": 3
   },
   {
     "chinese": "日落时分说爱你2",
@@ -415,10 +413,14 @@
       {
         "label": "Cần có Vip",
         "url": "https://wetv.vip/vi/play/rqrl3m2fgxs4miy/u4102ckfbqd"
+      },
+      {
+        "label": "Chậm thì bật 1111",
+        "url": "https://ok.ru/video/c77632523"
       }
     ],
     "vietnameseWatchUrl": "https://dailymotion.com/playlist/xe9if2",
-    "detailNotes": "Nữ:\nNữ 1 - Ngô Kiện Lam - Amina (吴健岚), 50t, Khởi nghiệp AI\nNữ 2 - Trương Đình Đình - Đại Phúc (张婷婷), 50t, Nhà sản xuất phim\nNữ 3 - Thái Vũ Phàm - Ivy (蔡雨帆), 47t\nNữ 4 - Phùng Nhất Ly - Tam Mã (冯一骊), 48t\n\nNam:\nNam 1 - Tôn Á Châu (孙亚洲), 55t, Tổng giám đốc trung tâm thương mại.\nNam 2 - Liêu Vĩ Hoành - Mason (廖伟宏), 50t\nNam 3 - Lục Tỷ - Tony (陆玺), 48t\nNam 4 - Tống Ninh (宋宁), 52t"
+    "detailNotes": "Nữ:\nNữ 1 - Ngô Kiện Lam - Amina (吴健岚), 50t, Khởi nghiệp AI\nNữ 2 - Trương Đình Đình - Đại Phúc (张婷婷), 50t, Nhà sản xuất phim\nNữ 3 - Thái Vũ Phàm - Ivy (蔡雨帆), 47t\nNữ 4 - Phùng Nhất Ly - Tam Mã (冯一骊), 48t\nNữ 5 - Trần Tĩnh (陈静)\n\nNam:\nNam 1 - Tôn Á Châu (孙亚洲), 55t, Tổng giám đốc trung tâm thương mại.\nNam 2 - Liêu Vĩ Hoành - Mason (廖伟宏), 50t\nNam 3 - Lục Tỷ - Tony (陆玺), 48t\nNam 4 - Tống Ninh (宋宁), 52t\nNam 5 - Tiền Triệu Phi (钱兆飞), 50t"
   },
   {
     "chinese": "有秘密的我们3",
@@ -489,8 +491,7 @@
       }
     ],
     "chineseWatchUrl": "https://www.youku.tv/v/v_show/id_XNjU3MDEzNTE5Mg==.html",
-    "detailNotes": "Nam:\nNam 1 - Hoàng Tư Dương (黄思洋), 21t\nNam 2- Kim Chấn Vũ (金震宇), 24t\nNam3 - Cao Vũ Hằng (高宇恒), 22t\nNam 4 - Vương Thịnh (王晟), 24t\nNam 5 - Trịnh Thủ Đống (郑守栋), \nNam 6 - Lương Vịnh Phong (梁泳枫), 25t\nNam 7 - Lý Tông Đạo (李宗道), 27t\nNam 8 - Vương Thiên Tình (王天晴), 24t\nNam 9 - Lôi Thanh Hoan - Tobe (雷清欢)\n\nNữ:\nNữ 1 - Nhậm Thuần Hy (任淳熙)\nNữ 2 - Lưu Dư Ninh - Ally (刘予宁)\nNữ 3 - Thái Tử Y (蔡子伊)\nNữ 4 - Lưu Hân Nhiễm (刘欣橪)\nNữ 5 - Trương Nghệ (张艺), 23t\nNữ 6 - Tiền Thi Hàm - Annie (钱诗涵), 25t\nNữ 7 - Hồ Khả Nhi (胡可儿), 21t\nNữ 8 - Lưu Lạc Di (刘乐怡), 24t\nNữ 9 - Trần Thư Việt - Awakeei (陈舒越)",
-    "hotOrder": 3
+    "detailNotes": "Nam:\nNam 1 - Hoàng Tư Dương (黄思洋), 21t\nNam 2- Kim Chấn Vũ (金震宇), 24t\nNam3 - Cao Vũ Hằng (高宇恒), 22t\nNam 4 - Vương Thịnh (王晟), 24t\nNam 5 - Trịnh Thủ Đống (郑守栋), \nNam 6 - Lương Vịnh Phong (梁泳枫), 25t\nNam 7 - Lý Tông Đạo (李宗道), 27t\nNam 8 - Vương Thiên Tình (王天晴), 24t\nNam 9 - Lôi Thanh Hoan - Tobe (雷清欢)\n\nNữ:\nNữ 1 - Nhậm Thuần Hy (任淳熙)\nNữ 2 - Lưu Dư Ninh - Ally (刘予宁)\nNữ 3 - Thái Tử Y (蔡子伊)\nNữ 4 - Lưu Hân Nhiễm (刘欣橪)\nNữ 5 - Trương Nghệ (张艺), 23t\nNữ 6 - Tiền Thi Hàm - Annie (钱诗涵), 25t\nNữ 7 - Hồ Khả Nhi (胡可儿), 21t\nNữ 8 - Lưu Lạc Di (刘乐怡), 24t\nNữ 9 - Trần Thư Việt - Awakeei (陈舒越)"
   },
   {
     "chinese": "妈妈我要恋爱啦",
@@ -1626,8 +1627,7 @@
     "chineseWatchUrls": [],
     "chineseWatchUrl": "",
     "detailNotes": "",
-    "id": "nhip-dap-trai-tim-s5",
-    "hotOrder": 4
+    "id": "nhip-dap-trai-tim-s5"
   },
   {
     "chinese": "心动的信号 1-8",
