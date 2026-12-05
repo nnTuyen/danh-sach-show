@@ -1,5 +1,40 @@
 [
   {
+    "vietnamese": "Unfriend: Đêm vượt ranh giới",
+    "chinese": "언프렌드: 선 넘는 밤",
+    "english": "Unfriend: A night crossing the line",
+    "country": "korea",
+    "status": "airing",
+    "platform": "Youtube",
+    "time": "T3",
+    "rating": 5,
+    "year": "1-12-2026",
+    "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-118.jpg",
+    "vietnameseWatchUrls": [
+      {
+        "label": "720p",
+        "url": "https://bili.im/CxDeSCD"
+      },
+      {
+        "label": "Sub đẹp",
+        "url": "https://dailymotion.com/playlist/xeh35m"
+      },
+      {
+        "label": "Chính chủ",
+        "url": "https://youtube.com/playlist?list=PLY09jHPgqDLc&si=ObkI0aSis77IWr6a"
+      }
+    ],
+    "vietnameseWatchUrl": "https://bili.im/CxDeSCD",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": "",
+    "description": "Liệu giữa nam và nữ có tồn tại tình bạn?",
+    "tags": [
+      "normal"
+    ],
+    "id": "unfriend-dem-vuot-ranh-gioi"
+  },
+  {
     "vietnamese": "Chuyện Tình Của Anh Chị Em Tôi S2",
     "chinese": "연애남매2",
     "english": "My Sibling's Romance S2",
