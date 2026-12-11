@@ -3167,6 +3167,15 @@ function splitCastBlocks(detailNotes) {
   };
   for (const rawLine of raw) {
     const line = rawLine.replace(/\s+$/, '');
+    // Section headings ("Nam:" / "Nữ:") always form their own block, even
+    // when glued to the first person of the section and the block is only
+    // closed later by "#####". Without this, the heading would be mistaken
+    // for that person's card head and "Nam 1 - ..." would leak into the body.
+    if (/^(nữ|nam)\s*:?$/i.test(line.trim())) {
+      flush();
+      blocks.push([line.trim()]);
+      continue;
+    }
     if (/#####\s*$/.test(line)) {
       // Marker closes the block; any text before it stays in this block.
       const content = line.replace(/\s*#####\s*$/, '').trim();
@@ -4671,7 +4680,7 @@ function initSheetSwipe() {
 
 // App Entry Point
 document.addEventListener('DOMContentLoaded', () => {
-  console.log('dating-hub app.js?v=20261103a');
+  console.log('dating-hub app.js?v=20261211a');
   initTheme();
   applyAdminGate();
   initFavorites();
