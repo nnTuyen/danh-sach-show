@@ -281,6 +281,32 @@
     "id": "i-am-solo-s34"
   },
   {
+    "vietnamese": "I am solo S35",
+    "chinese": "나는 SOLO 나는 솔로",
+    "english": "I am solo S35",
+    "country": "korea",
+    "status": "airing",
+    "platform": "SBS",
+    "time": "18h T5",
+    "year": "2026",
+    "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-119.jpg",
+    "vietnameseWatchUrls": [
+      {
+        "label": "Auto sub",
+        "url": "https://bili.im/4S0gPe0"
+      }
+    ],
+    "vietnameseWatchUrl": "https://bili.im/4S0gPe0",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": "",
+    "description": "Mùa 35 của show I am solo.",
+    "tags": [
+      "normal"
+    ],
+    "id": "i-am-solo-s35"
+  },
+  {
     "vietnamese": "Đuổi bắt sinh tử",
     "chinese": "술래게임",
     "english": "Deadly Tag",
