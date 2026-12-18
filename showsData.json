@@ -7,7 +7,7 @@
     "status": "airing",
     "platform": "Youtube",
     "time": "T3",
-    "rating": 5,
+    "rating": 4,
     "year": "1-12-2026",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-118.jpg",
     "vietnameseWatchUrls": [
@@ -140,11 +140,16 @@
     "country": "korea",
     "status": "airing",
     "platform": "SBS",
-    "time": "T6",
-    "year": "2026",
+    "time": "18h T6",
+    "year": "18-12-2026",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-120.jpg",
-    "vietnameseWatchUrls": [],
-    "vietnameseWatchUrl": "",
+    "vietnameseWatchUrls": [
+      {
+        "label": "Auto sub",
+        "url": "https://bili.im/7YKUp4n"
+      }
+    ],
+    "vietnameseWatchUrl": "https://bili.im/7YKUp4n",
     "chineseWatchUrls": [],
     "chineseWatchUrl": "",
     "detailNotes": "Nam:\n18YSik, 1990, Lính cứu hỏa năm thứ 9. Sở hữu một ngôi nhà ở Incheon. Chuyên ngành Taekwondo thời đại học. Cung Bạch Dương. ESTP/ESTJ.\n20YH, 1990, Phụ trách quản lý chất lượng tại Hyundai Engineering. Cung Song Ngư.\n29SC, 1997, Chủ phòng tập Taekwondo. Cung Ma Kết.\n30SC, 1989, Kế toán thuế.\n5Jsoo, 1990, Công ty An toàn Điện Hàn Quốc. Chuyển đến Jeonju năm 2019. Cựu trung sĩ lực lượng đặc biệt (4 năm). Giữ 8 chứng chỉ.\n\nNữ:\nYongdam\nBaekhap\nDongbaek\nJangmi\nGukhwa",
@@ -152,7 +157,8 @@
     "tags": [
       "normal"
     ],
-    "id": "i-am-solo-love-forever-s18"
+    "id": "i-am-solo-love-forever-s18",
+    "rating": 4
   },
   {
     "vietnamese": "Tình yêu của con tôi S3",
@@ -161,7 +167,7 @@
     "country": "korea",
     "status": "airing",
     "platform": "TvN",
-    "time": "T4",
+    "time": "21h T4",
     "rating": 5,
     "year": "11-11-2026",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-116.jpg",
@@ -203,7 +209,7 @@
     "status": "completed",
     "platform": "Mango TV",
     "time": "12h T2",
-    "rating": 2.5,
+    "rating": 3,
     "year": "12-10-2026",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-113.jpg",
     "vietnameseWatchUrls": [
@@ -235,9 +241,9 @@
     "id": "ban-tinh-ca-danh-cho-em-s3"
   },
   {
-    "vietnamese": "Kế hoạch của quỷ dữ S3",
-    "chinese": "데블스 플랜 3",
-    "english": "The Devil's Plan S3",
+    "vietnamese": "Kế hoạch của quỷ dữ S1-3",
+    "chinese": "데블스 플랜 1-3",
+    "english": "The Devil's Plan S1-3",
     "country": "korea",
     "status": "completed",
     "platform": "Netflix",
@@ -248,18 +254,14 @@
     "vietnameseWatchUrls": [
       {
         "label": "Sub chuẩn",
-        "url": "https://sofaflix.hair/phim/ke-hoach-cua-quy-du-phan-3"
-      },
-      {
-        "label": "Nguồn C",
-        "url": "https://phim.nguonc.com/phim/ke-hoach-cua-quy-du-phan-3"
+        "url": "https://kkphim2.com/tim-kiem?keyword=The%20Devil%27s%20Plan"
       },
       {
         "label": "Sub chuẩn",
-        "url": "https://mamphim.space/phim/ke-hoach-cua-quy-du-phan-3.09feFR8S"
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=The+Devil%27s+Plan"
       }
     ],
-    "vietnameseWatchUrl": "https://sofaflix.hair/phim/ke-hoach-cua-quy-du-phan-3",
+    "vietnameseWatchUrl": "https://kkphim2.com/tim-kiem?keyword=The%20Devil%27s%20Plan",
     "chineseWatchUrls": [
       {
         "label": "Trailer",
@@ -308,8 +310,8 @@
     "country": "korea",
     "status": "airing",
     "platform": "SBS",
-    "time": "18h T5",
-    "year": "2026",
+    "time": "21h T5",
+    "year": "17-12-2026",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-119.jpg",
     "vietnameseWatchUrls": [
       {
@@ -325,7 +327,8 @@
     "tags": [
       "normal"
     ],
-    "id": "i-am-solo-s35"
+    "id": "i-am-solo-s35",
+    "rating": 4
   },
   {
     "vietnamese": "Đuổi bắt sinh tử",
@@ -395,7 +398,7 @@
         "url": "https://ok.ru/video/c68270603"
       },
       {
-        "label": "Tập mới ra chậm 1 tuần - Sub auto",
+        "label": "Sub auto",
         "url": "https://www.youtube.com/playlist?list=PL6cx4wEBokSHihMCiCe7NEfPoIcUyFBhe"
       }
     ],
@@ -462,7 +465,7 @@
     "vietnamese": "Hãy nói \"Anh yêu em\" lúc hoàng hôn S2",
     "status": "airing",
     "platform": "Tencent Video",
-    "time": "Thứ 2 16-11",
+    "time": "20h T3 T4",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-2-v2.jpg",
     "chineseWatchUrl": "https://v.qq.com/x/cover/mzc00200qh3fqb7.html",
     "tags": [
@@ -916,22 +919,26 @@
     "description": "Hai mươi chàng trai và cô gái hấp dẫn đang tìm kiếm tình yêu trên một hòn đảo hoang! Hai mươi người độc thân bắt đầu cuộc hành trình mười ngày để tìm kiếm tình yêu trong vùng hoang dã biệt lập. Dưới áp lực sinh tồn và những thử thách khắc nghiệt, họ sẽ bộc lộ thái độ cảm xúc chân thật nhất, đối mặt với sự lựa chọn tình yêu và thách thức sinh tồn. Trong vòng xoáy loại trừ và lựa chọn bạn đời liên tục, liệu họ có thể tìm thấy nửa kia của mình?",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/chung-ta-ngang-tai-ngang-suc-phan-2-690",
-        "label": "Mùa 2 - Yêu phim sub chuẩn"
+        "label": "Mùa 2 - Auto sub",
+        "url": "https://youtube.com/playlist?list=PLYJUPexfU8_kMuDxZfK3ZunWF2CG_8AV2&si=AMKrBZYYi05vqhGA"
       },
       {
-        "url": "https://youtube.com/playlist?list=PL3iBfhrz9gtB_CizlPngZNv6fjG1t_2L3&si=dD6dnf4d-OXZlt30",
-        "label": "Mùa 1 - Sub tự động Youtube"
+        "label": "Mùa 1 - Sub tự động Youtube",
+        "url": "https://youtube.com/playlist?list=PL3iBfhrz9gtB_CizlPngZNv6fjG1t_2L3&si=dD6dnf4d-OXZlt30"
       }
     ],
-    "vietnameseWatchUrl": "https://phimvietsub.click/chung-ta-ngang-tai-ngang-suc-phan-2-690",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLYJUPexfU8_kMuDxZfK3ZunWF2CG_8AV2&si=AMKrBZYYi05vqhGA",
     "year": "2025-2026",
-    "id": "chung-ta-ngang-tai-ngang-suc-mua-1-2"
+    "id": "chung-ta-ngang-tai-ngang-suc-mua-1-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "日落时分说爱你",
     "english": "Forever by Your Side",
-    "vietnamese": "Hãy nói \"Anh yêu em\" lúc hoàng hôn",
+    "vietnamese": "Nói yêu lúc hoàng hôn",
     "status": "completed",
     "platform": "Tencent Video",
     "tags": [
@@ -942,14 +949,18 @@
     "description": "Những người độc thân trưởng thành dũng cảm tham gia các chương trình truyền hình thực tế về tình yêu, mở ra một chương mới đầy táo bạo trong chuyện tình cảm! Dù ở độ tuổi nào, tình yêu vẫn tuyệt vời!",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/hay-noi-anh-yeu-em-luc-hoang-hon-686",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://youtube.com/playlist?list=PLIQr1rwD14fNCGSAZ_LcmmVfT9FBYzuut&si=zV4GxeNfOxqhsYtF"
       }
     ],
-    "vietnameseWatchUrl": "https://phimvietsub.click/hay-noi-anh-yeu-em-luc-hoang-hon-686",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLIQr1rwD14fNCGSAZ_LcmmVfT9FBYzuut&si=zV4GxeNfOxqhsYtF",
     "rating": 3,
     "year": "2025",
-    "id": "hay-noi-anh-yeu-em-luc-hoang-hon"
+    "id": "hay-noi-anh-yeu-em-luc-hoang-hon",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "好友好有爱 1-3季",
@@ -965,18 +976,22 @@
     "description": "Show khai thác ranh giới giữa tình bạn thân và khả năng tiến tới tình yêu. Các cặp hoặc nhóm bạn bước vào môi trường hẹn hò để kiểm tra xem sự thân thiết lâu năm là thói quen, sự phụ thuộc hay thật sự có tín hiệu lãng mạn. Tên Anh hiện chưa thấy một chuẩn quốc tế ổn định như Heart Signal hay Love Actually, nên giữ bản dịch dễ hiểu \"Best Friends' Love\" và bổ sung nghĩa \"friends to lovers\" trong mô tả.",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/ban-than-yeu-thuong-mua-3/tap-1a-60949",
-        "label": "Mùa 3 - Yeuphim sub chuẩn"
+        "label": "Mùa 3 - Auto sub",
+        "url": "https://youtube.com/playlist?list=PLeB59LO-xSDRSChX-gupMhaCGJCbZ1NBg&si=rN4QaJFdblUorqYA"
       },
       {
-        "url": "https://dailymotion.com/playlist/x8b29s",
-        "label": "Mùa 2"
+        "label": "Mùa 2",
+        "url": "https://dailymotion.com/playlist/x8b29s"
       }
     ],
-    "vietnameseWatchUrl": "https://phimvietsub.click/ban-than-yeu-thuong-mua-3/tap-1a-60949",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLeB59LO-xSDRSChX-gupMhaCGJCbZ1NBg&si=rN4QaJFdblUorqYA",
     "rating": 3,
     "year": "2023-2025",
-    "id": "ban-than-yeu-thuong-mua-1-3"
+    "id": "ban-than-yeu-thuong-mua-1-3",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "有秘密的我们 1-2季",
@@ -991,15 +1006,19 @@
     "description": "Một nhóm nam thanh nữ tú độc thân cùng khao khát tình yêu, mỗi người đều mang trong mình một “bí mật có thể ảnh hưởng đến chuyện tình cảm”. Họ giấu đi danh tính và nghề nghiệp thật khi bắt đầu hành trình tìm kiếm tình yêu giữa thành phố hoa lệ.\nMỗi người đặt “bí mật” của mình vào căn phòng thám tử tình yêu, và phải sẵn sàng đối mặt với hiệu ứng cánh bướm – khi một bí mật bị tiết lộ, mọi cảm xúc có thể đảo lộn bất cứ lúc nào.",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/giua-chung-ta-co-bi-mat-phan-2-1066",
-        "label": "Yêu phim - sub chuẩn"
+        "label": "Mùa 1 - Auto sub",
+        "url": "https://youtube.com/playlist?list=PLfhR_1MIi-qHiaxGSQucpSUk3QcOzaynM&si=YnGlJVc4yHKv-zAY"
       }
     ],
-    "vietnameseWatchUrl": "https://phimvietsub.click/giua-chung-ta-co-bi-mat-phan-2-1066",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLfhR_1MIi-qHiaxGSQucpSUk3QcOzaynM&si=YnGlJVc4yHKv-zAY",
     "rating": 3,
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-26.jpg",
     "year": "2024-2025",
-    "id": "giua-chung-ta-co-bi-mat-mua-1-2"
+    "id": "giua-chung-ta-co-bi-mat-mua-1-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "恋恋不忘的我们",
@@ -1016,13 +1035,17 @@
     "description": "Chúng Ta Không Quên Nhau / Chúng Ta Mãi Không Quên (Unforgettable Us) là show hẹn hò thực tế đã phát sóng trọn bộ trên Tencent Video. Dựa trên tên gốc \"恋恋不忘的我们\", chương trình nhiều khả năng xoay quanh hành trình người độc thân gặp gỡ, trò chuyện, tham gia nhiệm vụ kết nối và kiểm tra mức độ phù hợp qua các buổi hẹn. Phần tên tiếng Anh/Việt đã được chuẩn hóa theo hướng dễ tìm kiếm, ưu tiên tên nền tảng/YouTube nếu có, còn những show mới hoặc ít nguồn quốc tế được dịch nghĩa tự nhiên từ tiếng Trung.",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/moi-tinh-kho-quen-2722",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://youtube.com/playlist?list=PL2lc1pEZCwZMYLxhoePb9boD36MmbjD54&si=YZbVLFKLuav8yVEL"
       }
     ],
-    "vietnameseWatchUrl": "https://phimvietsub.click/moi-tinh-kho-quen-2722",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PL2lc1pEZCwZMYLxhoePb9boD36MmbjD54&si=YZbVLFKLuav8yVEL",
     "year": "2025",
-    "id": "moi-tinh-kho-quen"
+    "id": "moi-tinh-kho-quen",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "半熟恋人 1-4季",
@@ -1038,22 +1061,26 @@
     "description": "Giới thiệu \"Người Yêu Một Nửa Thân Thuộc Mùa 5\" là một chương trình truyền hình thực tế tập trung vào công việc và cuộc sống thực của những người ở độ tuổi cuối 30 và đầu 40. Một nhóm những cá nhân năng động ở độ tuổi cuối 30, tràn đầy những trải nghiệm sống phong phú và đa dạng, xuất hiện trong chương trình. Một số người là những người tiên phong trong sự nghiệp, trong khi những người khác là những người theo đuổi đam mê một cách tận tâm. Trải qua những thử thách của thời gian, họ vẫn giữ được sự hiểu biết sáng suốt về cuộc sống mà không bao giờ đánh mất khát khao chân thành về tình yêu. Cuối cùng, chương trình khắc họa một bức tranh đa dạng về các mối quan hệ của những người ở độ tuổi cuối 30 và đầu 40, thoát khỏi những ràng buộc về tuổi tác và các chuẩn mực truyền thống - tình yêu không có hình thức cố định; nơi trái tim dẫn lối, đó là nơi cuộc hành trình kết thúc.",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/phim/nguoi-yeu-mot-nua-than-thuoc-phan-4",
-        "label": "Mùa 4 - Rophim Sub chuẩn"
+        "label": "Mùa 4",
+        "url": "https://youtube.com/playlist?list=PL3iBfhrz9gtDg2FSsh_jZtyjHEFo23rcZ&si=Iu4_AZcj8BFTPrww"
       },
       {
-        "url": "https://youtube.com/playlist?list=PLj_FQtvyEQOXVl7mP17gbMf3EPhvndZI9&si=DVNxCwow4DeZb_8F",
-        "label": "Mùa 3 - Sub auto Youtube"
+        "label": "Mùa 3 - Sub auto Youtube",
+        "url": "https://youtube.com/playlist?list=PLj_FQtvyEQOXVl7mP17gbMf3EPhvndZI9&si=DVNxCwow4DeZb_8F"
       },
       {
-        "url": "https://ok.ru/dk?st.cmd=searchResult&st.mode=Movie&st.query=ng%C6%B0%E1%BB%9Di%20y%C3%AAu%20m%E1%BB%99t%20n%E1%BB%ADa%20th%C3%A2n%20thu%E1%BB%99c&st.grmode=Groups",
-        "label": "Mùa 1-2 - Ok.ru Mọi người tự chọn tập nhé"
+        "label": "Mùa 1-2 - Ok.ru Mọi người tự chọn tập nhé",
+        "url": "https://ok.ru/dk?st.cmd=searchResult&st.mode=Movie&st.query=ng%C6%B0%E1%BB%9Di%20y%C3%AAu%20m%E1%BB%99t%20n%E1%BB%ADa%20th%C3%A2n%20thu%E1%BB%99c&st.grmode=Groups"
       }
     ],
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/nguoi-yeu-mot-nua-than-thuoc-phan-4",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PL3iBfhrz9gtDg2FSsh_jZtyjHEFo23rcZ&si=Iu4_AZcj8BFTPrww",
     "rating": 5,
     "year": "2021-2025",
-    "id": "nguoi-yeu-mot-nua-than-thuoc-mua-1-4"
+    "id": "nguoi-yeu-mot-nua-than-thuoc-mua-1-4",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "有你的恋歌1",
@@ -1070,13 +1097,17 @@
     "description": "Bản Tình Ca Dành Cho Em là một chương trình thực tế đầy cảm xúc xoay quanh những chàng trai và cô gái trẻ, những người mang trong mình niềm đam mê âm nhạc mãnh liệt. Tại \"Ngôi nhà luyến ái\", họ bắt đầu hành trình tìm kiếm sự đồng điệu trong tâm hồn, nơi mà mỗi buổi hẹn hò và sáng tác âm nhạc là cầu nối đưa trái tim gần lại với nhau.",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/xem-phim/ban-tinh-ca-danh-cho-em.87570",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Sub auto",
+        "url": "https://youtube.com/playlist?list=PLZkcYpFInJDNjlfSCAUYUrlC-2UKkvMKV&si=LTRBxy86yQKS4lln"
       }
     ],
-    "vietnameseWatchUrl": "https://rophim1.vip/xem-phim/ban-tinh-ca-danh-cho-em.87570",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLZkcYpFInJDNjlfSCAUYUrlC-2UKkvMKV&si=LTRBxy86yQKS4lln",
     "year": "2025",
-    "id": "ban-tinh-ca-danh-cho-em-s1"
+    "id": "ban-tinh-ca-danh-cho-em-s1",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "至爱的亲爱的",
@@ -1088,18 +1119,22 @@
       "normal"
     ],
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-30.jpg",
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/chuyen-tinh-anh-chi-em-toi-ban-trung",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLIQr1rwD14fPR_paJRrQ9aIgipRyr2_UZ&si=y-aQEdq2Xo8-RM_K",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/phim/chuyen-tinh-anh-chi-em-toi-ban-trung",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://youtube.com/playlist?list=PLIQr1rwD14fPR_paJRrQ9aIgipRyr2_UZ&si=y-aQEdq2Xo8-RM_K"
       }
     ],
     "country": "china",
     "description": "Show tương tự chuyện tình anh chị em bản Hàn - Trung nhưng không phải show mua bản quyền chính thức, nên có tên mới.",
     "rating": 4,
     "year": "2025",
-    "id": "than-ai-chi-ai"
+    "id": "than-ai-chi-ai",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "我们的恋爱合约",
@@ -1138,15 +1173,11 @@
     "description": "Bản Tình Ca Dành Cho Em là một chương trình thực tế đầy cảm xúc xoay quanh những chàng trai và cô gái trẻ, những người mang trong mình niềm đam mê âm nhạc mãnh liệt. Tại \"Ngôi nhà luyến ái\", họ bắt đầu hành trình tìm kiếm sự đồng điệu trong tâm hồn, nơi mà mỗi buổi hẹn hò và sáng tác âm nhạc là cầu nối đưa trái tim gần lại với nhau.",
     "vietnameseWatchUrls": [
       {
-        "label": "Rophim - Sub chuẩn",
-        "url": "https://rophim1.vip/phim/ban-tinh-ca-danh-cho-em-phan-2"
-      },
-      {
-        "label": "Yêu phim - Sub chuẩn",
-        "url": "https://phimvietsub.click/ban-tinh-ca-danh-cho-em-phan-2-543"
+        "label": "Sub auto",
+        "url": "https://youtube.com/playlist?list=PLZkcYpFInJDMvBklCFlv5PBpMaQknPIvx&si=IOjSTIus7wm27Tks"
       }
     ],
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/ban-tinh-ca-danh-cho-em-phan-2",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLZkcYpFInJDMvBklCFlv5PBpMaQknPIvx&si=IOjSTIus7wm27Tks",
     "rating": 4,
     "year": "2026",
     "id": "ban-tinh-ca-danh-cho-em-s2",
@@ -1430,18 +1461,22 @@
     "tags": [
       "normal"
     ],
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/chuyen-tinh-cua-anh-chi-em-toi",
+    "vietnameseWatchUrl": "https://kisskh.co/Drama/My-Sibling-s-Romance-Season-1?id=8759&q=true",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/phim/chuyen-tinh-cua-anh-chi-em-toi",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://kisskh.co/Drama/My-Sibling-s-Romance-Season-1?id=8759&q=true"
       }
     ],
     "rating": 5,
     "description": "Nó đã định nghĩa lại các chương trình hẹn hò với một bước ngoặt gia đình! Cùng với bốn cặp anh chị em ruột, họ tập hợp trong một ngôi nhà chung để giúp đỡ nhau tìm kiếm đối tác lãng mạn. Nó giới thiệu một khái niệm mới mẻ nơi các anh chị em bắt đầu hành trình tìm kiếm tình yêu, không chỉ cho bản thân mình mà còn cho nhau, tất cả dưới sự chứng kiến của các anh chị em của họ.",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-42.jpg",
     "year": "2024",
-    "id": "chuyen-tinh-cua-anh-chi-em-toi"
+    "id": "chuyen-tinh-cua-anh-chi-em-toi",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "喜欢你我也是 1-5季",
@@ -1654,15 +1689,11 @@
     "english": "Live house",
     "vietnamese": "Nhà Trọ Bạn Bè",
     "status": "completed",
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/nha-tro-ban-be",
+    "vietnameseWatchUrl": "https://youtube.com/playlist?list=PLB_lie3fxsakn8vTJSeOj8uZV1-u_tMjD&si=emrhf-BgemjEHQlu",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/phim/nha-tro-ban-be",
-        "label": "Rophim - Sub chuẩn"
-      },
-      {
-        "url": "https://phimvietsub.click/nha-tro-ban-be-3308",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://youtube.com/playlist?list=PLB_lie3fxsakn8vTJSeOj8uZV1-u_tMjD&si=emrhf-BgemjEHQlu"
       }
     ],
     "tags": [
@@ -1674,7 +1705,11 @@
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-51.jpg",
     "year": "2025",
     "platform": "Youku",
-    "id": "nha-tro-ban-be"
+    "id": "nha-tro-ban-be",
+    "time": "T2",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "하트 시그널 5",
@@ -1690,16 +1725,12 @@
     "description": "Cuộc sống chung của những chàng trai và cô gái trẻ bắt đầu tại Signal House, nơi tràn ngập những kỳ vọng tươi đẹp về tình yêu và sự lãng mạn. Những \"nhà tiên tri\" với kinh nghiệm dày dặn trong hẹn hò và tình yêu sẽ tìm kiếm những người yêu tiềm năng tại Signal House. Trò chơi tình yêu hồi hộp nhất bắt đầu từ đây.",
     "vietnameseWatchUrls": [
       {
-        "label": "Kisskh - Sub auto (Tầm 11h tối T4 có sub)",
+        "label": "Kisskh - Sub auto",
         "url": "https://kisskh.co/Drama/Heart-Signal-Season-5/Episode-7?id=12805&ep=214568&page=0&pageSize=100"
       },
       {
-        "label": "Sub chuẩn",
-        "url": "https://mintplay-vn.vercel.app/playlist/heart-signal-5-vietsub"
-      },
-      {
-        "label": "Sub chuẩn - Chỉ đến tập 9",
-        "url": "https://phimvietsub.click/nhip-dap-trai-tim-phan-5-6413"
+        "label": "Auto sub - Thiếu vài tập do bản quyền.",
+        "url": "https://bili.im/HS3LU4W"
       }
     ],
     "vietnameseWatchUrl": "https://kisskh.co/Drama/Heart-Signal-Season-5/Episode-7?id=12805&ep=214568&page=0&pageSize=100",
@@ -1725,15 +1756,11 @@
     "rating": 5,
     "vietnameseWatchUrls": [
       {
-        "label": "Onflix - Sub chuẩn",
-        "url": "https://onflix.lat/tim-kiem?q=heart%20signal"
-      },
-      {
-        "label": "Rophim - Sub chuẩn",
-        "url": "https://rophim1.vip/xem-phim/tin-hieu-con-tim-phan-7.75910"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=heart%20signal"
       }
     ],
-    "vietnameseWatchUrl": "https://onflix.lat/tim-kiem?q=heart%20signal",
+    "vietnameseWatchUrl": "https://kkphim2.com/tim-kiem?keyword=heart%20signal",
     "year": "2018-2025",
     "platform": "Tencent Video",
     "time": "",
@@ -1973,11 +2000,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-60.png",
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=perfect%20match",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/tim-kiem?keyword=Perfect+Match&sort_field=new&cats%5B1%5D=5",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=perfect%20match",
-        "label": "Yêu Phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Perfect+Match&sort_field=new&cats%5B1%5D=5"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Perfect+Match&category=&country=&year=&sort_lang=&sort_field=modified.time&sort_type=desc"
       }
     ],
     "tags": [
@@ -1987,7 +2018,11 @@
     "description": "Show đưa các thí sinh nổi tiếng từ nhiều reality show khác nhau vào chung một villa ở Tulum để ghép đôi, đổi cặp và cạnh tranh tìm “perfect match”.",
     "year": "2023-2026",
     "rating": 3,
-    "id": "nua-kia-hoan-hao-s1-4"
+    "id": "nua-kia-hoan-hao-s1-4",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Love Never Lies",
@@ -1996,11 +2031,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-61.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=love%20never%20l",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/tim-kiem?keyword=Love+Never+Lies&sort_field=new&cats%5B1%5D=5",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=love%20never%20l",
-        "label": "Yêu Phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Love+Never+Lies&sort_field=new&cats%5B1%5D=5"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Love%20Never%20Lies"
       }
     ],
     "tags": [
@@ -2010,7 +2049,11 @@
     "description": "Love Never Lies là một chương trình truyền hình thực tế của Netflix, trong đó các cặp đôi thử thách lòng tin của nhau thông qua công nghệ phát hiện nói dối hiện đại. Loạt chương trình thu hút sự chú ý vì cách kết hợp yếu tố tâm lý, trò chơi và drama quan hệ.",
     "year": "2021-2024",
     "rating": 3,
-    "id": "tinh-yeu-khong-lua-doi-s1-3"
+    "id": "tinh-yeu-khong-lua-doi-s1-3",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Too Hot To Handle: Latino",
@@ -2025,15 +2068,23 @@
     "country": "other",
     "description": "Trong chương trình thực tế này, các nam thanh nữ tú độc thân từ Mỹ Latinh và Tây Ban Nha sẽ nhận thử thách \"nhịn\" tình dục. Tin vui là sự tiết chế đi kèm với 100.000 USD.",
     "year": "2021",
-    "chineseWatchUrls": [
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "rating": 3,
+    "id": "su-cam-do-nong-bong-latinh",
+    "time": "",
+    "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/su-cam-do-nong-bong-latinh-7523",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/su-cam-do-nong-bong-latinh"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/su-cam-do-nong-bong-latinh"
       }
     ],
-    "chineseWatchUrl": "https://phimvietsub.click/su-cam-do-nong-bong-latinh-7523",
-    "rating": 3,
-    "id": "su-cam-do-nong-bong-latinh"
+    "vietnameseWatchUrl": "https://kkphim2.com/phim/su-cam-do-nong-bong-latinh",
+    "detailNotes": ""
   },
   {
     "chinese": "Too Hot to Handle: Brazil",
@@ -2050,12 +2101,20 @@
     "year": "2021-2022",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=Too%20Hot%20to%20Handle",
-        "label": "Yêu Phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Too+Hot+To+Handle%3A+Brazil"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Too%20Hot%20to%20Handle%3A%20Brazil"
       }
     ],
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=Too%20Hot%20to%20Handle",
-    "id": "su-cam-do-nong-bong-brazil-s1-2"
+    "vietnameseWatchUrl": "https://phim.nguonc.com/tim-kiem?keyword=Too+Hot+To+Handle%3A+Brazil",
+    "id": "su-cam-do-nong-bong-brazil-s1-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Too Hot to Handle: Spain",
@@ -2064,11 +2123,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-64.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/su-cam-do-nong-bong-tay-ban-nha-7525",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/su-cam-do-nong-bong-tay-ban-nha",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/su-cam-do-nong-bong-tay-ban-nha-7525",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/su-cam-do-nong-bong-tay-ban-nha"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/su-cam-do-nong-bong-tay-ban-nha"
       }
     ],
     "tags": [
@@ -2078,7 +2141,11 @@
     "description": "Một nhóm trai xinh gái đẹp được đưa tới khu nghỉ dưỡng sang trọng với suy nghĩ họ sẽ tham gia show hẹn hò tự do. Nhưng sau đó họ bị “Lana” — AI hình nón nổi tiếng của chương trình — thông báo rằng: cấm hôn, cấm quan hệ tình dục, cấm mọi tiếp xúc thân mật quá mức.",
     "year": "2025",
     "rating": 3,
-    "id": "su-cam-do-nong-bong-tay-ban-nha"
+    "id": "su-cam-do-nong-bong-tay-ban-nha",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Too Hot To Handle: Germany",
@@ -2087,11 +2154,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-65.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=Too%20Hot%20to%20Handle",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/tim-kiem?keyword=Too+Hot+to+Handle%3A+Germany",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=Too%20Hot%20to%20Handle",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Too+Hot+to+Handle%3A+Germany"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Too%20Hot%20To%20Handle%3A%20Germany"
       }
     ],
     "tags": [
@@ -2101,20 +2172,28 @@
     "description": "Mười người độc thân quyến rũ cùng hội ngộ tại một thiên đường nhiệt đới. Họ không hề biết rằng để giành được giải thưởng trị giá 200.000 €, họ sẽ phải từ bỏ hoàn toàn việc quan hệ tình dục.",
     "year": "2023-2024",
     "rating": 3,
-    "id": "su-cam-do-nong-bong-duc-s1-2"
+    "id": "su-cam-do-nong-bong-duc-s1-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Love Is Blind",
-    "english": "Love Is Blind S1-9",
-    "vietnamese": "Love Is Blind S1-9",
+    "english": "Love Is Blind S1-11",
+    "vietnamese": "Love Is Blind S1-11",
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-66.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=Love%20Is%20Blind",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/tim-kiem?keyword=Love+Is+Blind&sort_field=new&cats%5B1%5D=5",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=Love%20Is%20Blind",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Love+Is+Blind&sort_field=new&cats%5B1%5D=5"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Love%20Is%20Blind"
       }
     ],
     "tags": [
@@ -2122,9 +2201,13 @@
     ],
     "country": "other",
     "description": "Nick và Vanessa Lachey dẫn chính trong thử nghiệm xã hội này, trong đó những người đàn ông và phụ nữ độc thân sẽ tìm kiếm tình yêu và hứa hôn trước khi gặp mặt trực tiếp.",
-    "year": "2020-2025",
+    "year": "2020-2026",
     "rating": 3,
-    "id": "love-is-blind-s1-9"
+    "id": "love-is-blind-s1-9",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Rak Rak: Sense Of Love",
@@ -2133,11 +2216,15 @@
     "status": "completed",
     "platform": "Viu",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-67.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/rak-rak-truc-giac-tinh-yeu-7375",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/rak-rak-truc-giac-tinh-yeu",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/rak-rak-truc-giac-tinh-yeu-7375",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/rak-rak-truc-giac-tinh-yeu"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/rak-rak-truc-giac-tinh-yeu"
       }
     ],
     "tags": [
@@ -2148,7 +2235,10 @@
     "year": "30-04-2026",
     "rating": 3,
     "time": "8/8 Tập",
-    "id": "rak-rak-truc-giac-tinh-yeu"
+    "id": "rak-rak-truc-giac-tinh-yeu",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Badly in Love",
@@ -2157,11 +2247,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-68.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/tinh-yeu-noi-loan-phan-1-7459",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/tinh-yeu-noi-loan-phan-1",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/tinh-yeu-noi-loan-phan-1-7459",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/tinh-yeu-noi-loan-phan-1"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/tinh-yeu-noi-loan-phan-1"
       }
     ],
     "tags": [
@@ -2171,7 +2265,11 @@
     "rating": 4,
     "description": "Trong series hẹn hò đầu tiên của Nhật Bản dành cho những trẻ trâu nổi loạn, 11 người độc thân xung đột, gắn bó và sống chung trong 14 ngày để dốc sức tìm kiếm nửa kia.",
     "year": "2025",
-    "id": "tinh-yeu-noi-loan"
+    "id": "tinh-yeu-noi-loan",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Single’s Inferno",
@@ -2180,11 +2278,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-69.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=%C4%90%E1%BB%8Ba%20ng%E1%BB%A5c%20%C4%91%E1%BB%99c%20th%C3%A2n",
+    "vietnameseWatchUrl": "https://kkphim2.com/tim-kiem?keyword=Single%E2%80%99s%20Inferno",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=%C4%90%E1%BB%8Ba%20ng%E1%BB%A5c%20%C4%91%E1%BB%99c%20th%C3%A2n",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Mùa 1-5",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Single%E2%80%99s%20Inferno"
+      },
+      {
+        "label": "Mùa 1-4",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Single%E2%80%99s+Inferno"
       }
     ],
     "tags": [
@@ -2194,7 +2296,11 @@
     "rating": 5,
     "description": "Mắc kẹt và sẵn sàng hẹn hò, hội độc thân ưa tán tỉnh tìm tình yêu trên hòn đảo hoang. Chỉ khi có đôi họ mới có thể thoát ra và tận hưởng đêm hẹn lãng mạn nơi thiên đường.",
     "year": "2021-2026",
-    "id": "dia-nguc-doc-than-s1-5"
+    "id": "dia-nguc-doc-than-s1-5",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Selling Sunset",
@@ -2203,11 +2309,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-70.jpg",
-    "vietnameseWatchUrl": "https://crack.co.com/?search=Selling+Sunset",
+    "vietnameseWatchUrl": "https://kkphim2.com/tim-kiem?keyword=Selling%20Sunset",
     "vietnameseWatchUrls": [
       {
-        "url": "https://crack.co.com/?search=Selling+Sunset",
-        "label": "Blu Phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=Selling%20Sunset"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Selling+Sunset"
       }
     ],
     "tags": [
@@ -2217,20 +2327,24 @@
     "description": "Selling Sunset là một series truyền hình thực tế nổi tiếng của Mỹ phát sóng trên Netflix. Chương trình theo chân các nữ đại lý môi giới bất động sản xinh đẹp và sành điệu làm việc tại Oppenheim Group — công ty chuyên bán các căn biệt thự siêu sang với giá hàng triệu USD tại khu vực Los Angeles và vùng lân cận.\nShow không chỉ mang đến những bất động sản xa hoa, choáng ngợp mà còn thu hút lượng lớn người xem nhờ những drama kịch tính chốn công sở, các mối quan hệ tình cảm phức tạp và thời trang đẳng cấp của dàn cast",
     "year": "2019-2025",
     "rating": 2,
-    "id": "moi-gioi-hoang-hon-s1-9"
+    "id": "moi-gioi-hoang-hon-s1-9",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Love Island",
-    "english": "Love Island S1-3",
-    "vietnamese": "Đảo tình yêu Hoa Kỳ S1-3",
+    "english": "Love Island S1-5",
+    "vietnamese": "Đảo tình yêu S1-5",
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-71.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/?search=Love+Island",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/tim-kiem?keyword=Love+Island&sort_field=new&cats%5B1%5D=5",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/?search=Love+Island",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/tim-kiem?keyword=Love+Island&sort_field=new&cats%5B1%5D=5"
       }
     ],
     "tags": [
@@ -2240,7 +2354,11 @@
     "description": "Những trái tim tìm yêu rời sa mạc quay trở lại bờ biển cho một mùa hè đầy tình yêu, cám dỗ và những cơ hội khi tắm mình dưới ánh nắng Hawaii.",
     "year": "2018-2021",
     "rating": 3,
-    "id": "dao-tinh-yeu-hoa-ky-s1-3"
+    "id": "dao-tinh-yeu-hoa-ky-s1-3",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "진짜 괜찮은 사람",
@@ -2249,11 +2367,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-72.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/hay-hen-ho-voi-ban-toi-di-2908",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/hen-ho-voi-ban-toi-di",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/hay-hen-ho-voi-ban-toi-di-2908",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/hen-ho-voi-ban-toi-di"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/hay-hen-ho-voi-ban-toi-di"
       }
     ],
     "tags": [
@@ -2263,7 +2385,11 @@
     "description": "Một chương trình hẹn hò “có một không hai” khi chính các ngôi sao vào vai mai mối, giới thiệu bạn bè thật của mình để tìm kiếm tình yêu. Hãy cùng chứng kiến những khoảnh khắc ngượng ngùng, những cú “thả thính” bất ngờ và những tín hiệu tình cảm lẫn lộn khiến cả người trong cuộc lẫn khán giả phải thót tim. Liệu bạn có hẹn hò với… bạn của tôi?",
     "year": "2025",
     "rating": 3,
-    "id": "hay-hen-ho-voi-ban-toi-di"
+    "id": "hay-hen-ho-voi-ban-toi-di",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "너의연애",
@@ -2272,13 +2398,8 @@
     "status": "completed",
     "platform": "Tving",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-73.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/to-get-her-2297",
-    "vietnameseWatchUrls": [
-      {
-        "url": "https://phimvietsub.click/to-get-her-2297",
-        "label": "Yêu phim - Sub chuẩn"
-      }
-    ],
+    "vietnameseWatchUrl": "",
+    "vietnameseWatchUrls": [],
     "tags": [
       "all-female"
     ],
@@ -2286,7 +2407,11 @@
     "description": "Show Hàn quốc Lesbian",
     "year": "2025",
     "rating": 3,
-    "id": "to-get-her"
+    "id": "to-get-her",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "자식 방생 프로젝트 합숙맞선",
@@ -2295,11 +2420,11 @@
     "status": "completed",
     "platform": "SBS",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-74.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/cung-me-di-hen-ho-326",
+    "vietnameseWatchUrl": "https://kisskh.co/Drama/Match-to-Marry--With-Parents-Season-1?id=12273&q=true",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/cung-me-di-hen-ho-326",
-        "label": "Yêu Phim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://kisskh.co/Drama/Match-to-Marry--With-Parents-Season-1?id=12273&q=true"
       }
     ],
     "tags": [
@@ -2309,24 +2434,28 @@
     "rating": 4,
     "description": "Đây là một chương trình hẹn hò thực tế, nơi 10 người độc thân nghiêm túc với hôn nhân cùng sống chung trong 5 đêm 6 ngày. Đặc biệt, 10 người mẹ của họ cũng ở chung trong cùng một ngôi nhà, trực tiếp theo dõi toàn bộ quá trình hẹn hò của con cái từ khoảng cách gần.\nKhi những rung động, từ chối và cảm xúc chân thật diễn ra theo thời gian thực, các bà mẹ không chỉ quan sát mà còn chủ động đưa ra ý kiến, tạo nên những va chạm gay gắt giữa tình yêu và các điều kiện thực tế của hôn nhân. Điều này cũng làm bùng nổ những xung đột căng thẳng giữa mẹ và con, xoay quanh câu hỏi: ai mới là người phù hợp để kết hôn?",
     "year": "2026",
-    "id": "cung-me-di-hen-ho"
+    "id": "cung-me-di-hen-ho",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "내 새끼의 연애",
     "english": "When Our Kids Fall In Love S1-2",
-    "vietnamese": "Con Tôi Hẹn Hò S1-2",
+    "vietnamese": "Tình yêu của con tôi S1-2",
     "status": "completed",
     "platform": "TvN",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-75.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/con-toi-hen-ho-phan-2-6",
+    "vietnameseWatchUrl": "https://bili.im/yULJ6In",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/con-toi-hen-ho-phan-2-6",
-        "label": "Mùa 2 - Yêu phim sub chuẩn"
+        "label": "Mùa 2 - Auto sub",
+        "url": "https://bili.im/yULJ6In"
       },
       {
-        "url": "https://rophim1.vip/phim/con-toi-hen-ho",
-        "label": "Mùa 1 - Rophim Sub chuẩn"
+        "label": "Mùa 1 - Auto sub",
+        "url": "https://kisskh.co/Drama/When-Our-Kids-Fall-in-Love-Season-1?id=11848&q=true"
       }
     ],
     "tags": [
@@ -2336,7 +2465,11 @@
     "rating": 4,
     "description": "Câu chuyện xoay quanh những đứa bé chưa biết yêu sống chung cùng 1 không gian. Có các bậc phụ huynh đồng hành cùng con tìm hiểu tình yêu",
     "year": "2025-2026",
-    "id": "con-toi-hen-ho-s1-2"
+    "id": "con-toi-hen-ho-s1-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "Nineteen To Twenty",
@@ -2345,11 +2478,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-76.jpg",
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/muoi-chin-sang-hai-muoi",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/muoi-chin-sang-hai-muoi",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/phim/muoi-chin-sang-hai-muoi",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/muoi-chin-sang-hai-muoi"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/muoi-chin-sang-hai-muoi"
       }
     ],
     "tags": [
@@ -2359,7 +2496,11 @@
     "rating": 5,
     "description": "Một nhóm cô cậu cùng trải qua tuần cuối của tuổi teen và tuần đầu của tuổi hai mươi, khám phá tự do và đủ mọi khía cạnh \"lần đầu\" của tuổi trưởng thành.",
     "year": "2023",
-    "id": "muoi-chin-sang-hai-muoi"
+    "id": "muoi-chin-sang-hai-muoi",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "나는 SOLO 나는 솔로",
@@ -2417,15 +2558,11 @@
     "status": "completed",
     "platform": "Viu",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-79.jpg",
-    "vietnameseWatchUrl": "https://mamphim.site/tim-kiem?q=t%C3%ACnh%20y%C3%AAu%20b%E1%BB%8B%20chi%E1%BA%BFm%20h%E1%BB%AFu",
+    "vietnameseWatchUrl": "https://kkphim2.com/tim-kiem?keyword=t%C3%ACnh%20y%C3%AAu%20b%E1%BB%8B%20chi%E1%BA%BFm%20h%E1%BB%AFu",
     "vietnameseWatchUrls": [
       {
-        "url": "https://mamphim.site/tim-kiem?q=t%C3%ACnh%20y%C3%AAu%20b%E1%BB%8B%20chi%E1%BA%BFm%20h%E1%BB%AFu",
-        "label": "Mâm phim - Sub chuẩn"
-      },
-      {
-        "url": "https://rophim1.vip/tim-kiem?q=T%C3%ACnh+y%C3%AAu+b%E1%BB%8B+chi%E1%BA%BFm+h%E1%BB%AFu",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/tim-kiem?keyword=t%C3%ACnh%20y%C3%AAu%20b%E1%BB%8B%20chi%E1%BA%BFm%20h%E1%BB%AFu"
       }
     ],
     "tags": [
@@ -2435,7 +2572,11 @@
     "rating": 4,
     "description": "Tám thầy bói đã tập hợp lại để đọc cuộc sống hẹn hò trong tương lai của chính họ! Khi cùng nhau ở Ngôi nhà ma ám trong một tuần, các thầy bói trẻ tuổi sẽ sử dụng chuyên môn của mình để mù quáng tìm thấy tình yêu định mệnh của mình. Liệu họ có thể tìm được người bạn đời định mệnh của mình và họ sẽ làm gì khi tình cảm của họ quyết định đi ngược lại số phận? Hãy sẵn sàng tham gia câu chuyện tình yêu với Shin Dong Yeob, Yoo In Na, Gabee, Yoo Seon Ho và Park Sung Joon trên bảng điều khiển!",
     "year": "2024-2025",
-    "id": "tinh-yeu-bi-chiem-huu-s1-2"
+    "id": "tinh-yeu-bi-chiem-huu-s1-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "환승연애",
@@ -2444,8 +2585,12 @@
     "status": "completed",
     "platform": "Tving",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-80.png",
-    "vietnameseWatchUrl": "https://kisskh.co/Drama/EXchange-3---Transit-Love-Season-3?id=8502&q=true",
+    "vietnameseWatchUrl": "https://kkphim2.com/phim/tinh-yeu-qua-canh-phan-4",
     "vietnameseWatchUrls": [
+      {
+        "label": "Mùa 4 - Sub chuẩn",
+        "url": "https://kkphim2.com/phim/tinh-yeu-qua-canh-phan-4"
+      },
       {
         "label": "Mùa 3 - Kisskh auto sub",
         "url": "https://kisskh.co/Drama/EXchange-3---Transit-Love-Season-3?id=8502&q=true"
@@ -2453,10 +2598,6 @@
       {
         "label": "Mùa 2 - Chỉ có sub Tiếng Anh",
         "url": "https://kisskh.co/Drama/EXchange-2---Transit-Love-Season-2?id=5819&q=true"
-      },
-      {
-        "label": "Mùa 1",
-        "url": "https://mintplay-vn.vercel.app/playlist/transit-love-1-vietsub"
       }
     ],
     "tags": [
@@ -2548,15 +2689,15 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-84.png",
-    "vietnameseWatchUrl": "https://phimvietsub.click/muon-con-hon-e-1819",
+    "vietnameseWatchUrl": "https://kkphim2.com/phim/muon-con-hon-e-phan-1",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/muon-con-hon-e-1819",
-        "label": "Yêu phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/muon-con-hon-e-phan-1"
       },
       {
-        "url": "https://mamphim.site/phim/muon-con-hon-e.UKMqo1in",
-        "label": "Mâm phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/muon-con-hon-e-phan-1"
       }
     ],
     "tags": [
@@ -2566,7 +2707,11 @@
     "rating": 4,
     "description": "Sẵn sàng bước vào thế giới hẹn hò, những người độc thân lâu năm sẽ nhận được sự giúp đỡ của chuyên gia về phong cách, sức khỏe và sự tự tin. Liệu họ có vượt qua được những trở ngại trên con đường tìm kiếm tình yêu không?",
     "year": "2025",
-    "id": "muon-con-hon-e-2"
+    "id": "muon-con-hon-e-2",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "돌싱글즈 시즌4",
@@ -2575,15 +2720,11 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-85.jpg",
-    "vietnameseWatchUrl": "https://rophim1.vip/phim/tinh-yeu-sau-ly-hon-phan-4",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/tinh-yeu-sau-ly-hon-phan-4",
     "vietnameseWatchUrls": [
       {
-        "url": "https://rophim1.vip/phim/tinh-yeu-sau-ly-hon-phan-4",
-        "label": "Rổ phim - Sub chuẩn"
-      },
-      {
-        "url": "https://mamphim.site/phim/tinh-yeu-sau-ly-hon.yJ0Mrx0k",
-        "label": "Mâm phim - Sub chuẩn"
+        "label": "Sub đẹp đến tập 6",
+        "url": "https://phim.nguonc.com/phim/tinh-yeu-sau-ly-hon-phan-4"
       }
     ],
     "tags": [
@@ -2593,7 +2734,11 @@
     "rating": 5,
     "description": "Mới quay về trạng thái độc thân và sẵn sàng giao lưu, những người đàn ông và phụ nữ đã ly hôn đến Làng Dolsing để hẹn hò, chung sống và một lần nữa tìm kiếm tình yêu",
     "year": "2023",
-    "id": "tinh-yeu-sau-ly-hon-s4"
+    "id": "tinh-yeu-sau-ly-hon-s4",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "누난 내게 여자야",
@@ -2602,15 +2747,11 @@
     "status": "completed",
     "platform": "Viu",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-86.jpg",
-    "vietnameseWatchUrl": "https://www.yeuphimhan.net/2025/11/phi-cong-tre-theo-duoi-tinh-yeu.html",
+    "vietnameseWatchUrl": "https://kkphim2.com/phim/phi-cong-tre-theo-duoi-tinh-yeu",
     "vietnameseWatchUrls": [
       {
-        "url": "https://www.yeuphimhan.net/2025/11/phi-cong-tre-theo-duoi-tinh-yeu.html",
-        "label": "Yêu phim hàn - Sub chuẩn"
-      },
-      {
-        "url": "https://rophim1.vip/phim/phi-cong-tre-theo-duoi-tinh-yeu",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Sub đẹp",
+        "url": "https://kkphim2.com/phim/phi-cong-tre-theo-duoi-tinh-yeu"
       }
     ],
     "tags": [
@@ -2620,7 +2761,11 @@
     "rating": 4,
     "description": "Những chàng phi công trẻ trong công cuộc tán tỉnh các chị gái hơn tuổi, hứa hẹn mang tới 1 luồng gió mới cho show hẹn hò mới nhất này.",
     "year": "2025",
-    "id": "phi-cong-tre-theo-duoi-tinh-yeu"
+    "id": "phi-cong-tre-theo-duoi-tinh-yeu",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "舊愛新戀",
@@ -2730,15 +2875,11 @@
     "status": "completed",
     "platform": "Netflix",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-91.jpg",
-    "vietnameseWatchUrl": "https://phimvietsub.click/love-x-1168",
+    "vietnameseWatchUrl": "https://kisskh.co/Drama/Love--X---2025-?id=11989&q=true",
     "vietnameseWatchUrls": [
       {
-        "url": "https://phimvietsub.click/love-x-1168",
-        "label": "Yêu Phim - Sub chuẩn"
-      },
-      {
-        "url": "https://mamphim.site/phim/love-x.86BafHvu",
-        "label": "Mâm phim -Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://kisskh.co/Drama/Love--X---2025-?id=11989&q=true"
       }
     ],
     "tags": [
@@ -2748,7 +2889,11 @@
     "description": "Đây là chương trình truyền hình thực tế hẹn hò đột phá và đầy cảm hứng được sản xuất tại Thái Lan, nơi 12 người đàn ông và phụ nữ độc thân sống cùng nhau trên đảo Koh Samui, tách biệt khỏi thế giới bên ngoài, theo đuổi tình yêu bất tận. Thông qua các trò chơi cạnh tranh, họ giành được những cuộc hẹn hò và vật dụng sinh tồn. Cuối cùng, họ sẽ đưa ra quyết định cuối cùng về việc họ muốn tiếp tục gặp ai sau chương trình. \"X\" tượng trưng cho những điều chưa biết, những con đường giao nhau và những khả năng vô hạn - hãy cùng nhau tìm kiếm \"X\" trong mơ của bạn!",
     "year": "2025",
     "rating": 4,
-    "id": "love-x"
+    "id": "love-x",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "스킵",
@@ -2757,13 +2902,8 @@
     "status": "completed",
     "platform": "TvN",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-92.png",
-    "vietnameseWatchUrl": "https://mamphim.site/phim/hen-ho-than-toc.DG7acpZb",
-    "vietnameseWatchUrls": [
-      {
-        "label": "Mâm phim - Sub chuẩn",
-        "url": "https://mamphim.site/phim/hen-ho-than-toc.DG7acpZb"
-      }
-    ],
+    "vietnameseWatchUrl": "",
+    "vietnameseWatchUrls": [],
     "tags": [
       "normal"
     ],
@@ -2784,15 +2924,15 @@
     "status": "completed",
     "platform": "Prime Video",
     "image": "https://cdn.jsdelivr.net/gh/nnTuyen/danh-sach-show@main/images/show-93.jpg",
-    "vietnameseWatchUrl": "https://mamphim.site/phim/qua-canh-tinh-yeu.56EgPXFV",
+    "vietnameseWatchUrl": "https://kkphim2.com/phim/qua-canh-tinh-yeu",
     "vietnameseWatchUrls": [
       {
-        "url": "https://mamphim.site/phim/qua-canh-tinh-yeu.56EgPXFV",
-        "label": "Mâm phim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/qua-canh-tinh-yeu"
       },
       {
-        "url": "https://rophim1.vip/phim/qua-canh-tinh-yeu",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/qua-canh-tinh-yeu"
       }
     ],
     "tags": [
@@ -2802,7 +2942,11 @@
     "rating": 4,
     "description": "Đoàn tụ? Một tình yêu mới? Bạn sẽ chọn cái nào? Năm cặp người yêu cũ sống cùng nhau trong một khách sạn sang trọng trong một tháng Hocance. Một bộ phim tài liệu tình yêu thực tế và trưởng thành.",
     "year": "2023",
-    "id": "qua-canh-tinh-yeu"
+    "id": "qua-canh-tinh-yeu",
+    "time": "",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": "",
+    "detailNotes": ""
   },
   {
     "chinese": "커플팰리스2",
@@ -2819,8 +2963,13 @@
     "description": "100 người cùng bắt đầu cuộc sàng lọc lựa chọn đối tượng để kết hôn",
     "year": "2025",
     "time": "",
-    "vietnameseWatchUrls": [],
-    "vietnameseWatchUrl": "",
+    "vietnameseWatchUrls": [
+      {
+        "label": "Auto sub",
+        "url": "https://kisskh.co/Drama/Couple-Palace-Season-2?id=10212&q=true"
+      }
+    ],
+    "vietnameseWatchUrl": "https://kisskh.co/Drama/Couple-Palace-Season-2?id=10212&q=true",
     "chineseWatchUrls": [],
     "chineseWatchUrl": "",
     "detailNotes": "",
@@ -2844,20 +2993,18 @@
     "detailNotes": "Nữ 1 - Ji Seung\nNữ 2 - Ji Hye\nNữ 3 - Yu Jin\nNữ 4 - Ju Hee\n\nNam 1 - Si Won\nNam 2 - Jun Han\nNam 3 - Jin Woo\nNam 4 - Yun So",
     "vietnameseWatchUrls": [
       {
-        "url": "https://kisskh.co/Drama/Noona--You-Are-a-Woman-to-Me-Season-2?id=13047&q=true",
-        "label": "Sub auto - Có sub rất sớm"
+        "label": "Sub auto",
+        "url": "https://kisskh.co/Drama/Noona--You-Are-a-Woman-to-Me-Season-2?id=13047&q=true"
       },
       {
-        "url": "https://mamphim.site/phim/phi-cong-tre-theo-duoi-tinh-yeu.7yqpkMDC",
-        "label": "Mâm phim -Sub chuẩn"
-      },
-      {
-        "url": "https://rophim1.vip/phim/chi-oi-anh-yeu-em-phan-2",
-        "label": "Rophim - Sub chuẩn"
+        "label": "Auto sub",
+        "url": "https://bili.im/LIMzAzd"
       }
     ],
     "vietnameseWatchUrl": "https://kisskh.co/Drama/Noona--You-Are-a-Woman-to-Me-Season-2?id=13047&q=true",
-    "id": "phi-cong-tre-theo-duoi-tinh-yeu-s2"
+    "id": "phi-cong-tre-theo-duoi-tinh-yeu-s2",
+    "chineseWatchUrls": [],
+    "chineseWatchUrl": ""
   },
   {
     "chinese": "나는 SOLO 그 후 사랑은 계속된다",
@@ -2980,8 +3127,8 @@
     "chineseWatchUrl": "https://youtu.be/FfLAN3cm4AA?si=TTViSsL0NKLC5BHd",
     "chineseWatchUrls": [
       {
-        "url": "https://youtu.be/FfLAN3cm4AA?si=TTViSsL0NKLC5BHd",
-        "label": "Trailer"
+        "label": "Trailer",
+        "url": "https://youtu.be/FfLAN3cm4AA?si=TTViSsL0NKLC5BHd"
       }
     ],
     "tags": [
@@ -2994,12 +3141,21 @@
     "description": "Sẵn sàng bước vào thế giới hẹn hò, những người độc thân lâu năm sẽ nhận được sự giúp đỡ của chuyên gia về phong cách, sức khỏe và sự tự tin. Liệu họ có vượt qua được những trở ngại trên con đường tìm kiếm tình yêu không?",
     "vietnameseWatchUrls": [
       {
-        "url": "https://kisskh.co/Drama/Better-Late-than-Single---Season-2/Episode-1?id=13351&ep=218197&page=0&pageSize=100",
-        "label": "Sub tiếng việt"
+        "label": "Sub chuẩn",
+        "url": "https://kkphim2.com/phim/muon-con-hon-e-phan-2"
+      },
+      {
+        "label": "Sub chuẩn",
+        "url": "https://phim.nguonc.com/phim/muon-con-hon-e-phan-2"
+      },
+      {
+        "label": "Auto sub",
+        "url": "https://kisskh.co/Drama/Better-Late-than-Single---Season-2/Episode-1?id=13351&ep=218197&page=0&pageSize=100"
       }
     ],
-    "vietnameseWatchUrl": "https://kisskh.co/Drama/Better-Late-than-Single---Season-2/Episode-1?id=13351&ep=218197&page=0&pageSize=100",
-    "id": "muon-con-hon-e-s2"
+    "vietnameseWatchUrl": "https://kkphim2.com/phim/muon-con-hon-e-phan-2",
+    "id": "muon-con-hon-e-s2",
+    "detailNotes": ""
   },
   {
     "chinese": "솔로지옥 6",
@@ -3127,10 +3283,6 @@
       {
         "label": "Auto sub",
         "url": "https://kisskh.co/Drama/Love-Against-Time--2026-/Episode-1?id=13548&ep=221353&page=0&pageSize=100"
-      },
-      {
-        "label": "Sub chuẩn",
-        "url": "https://mintplay-vn.vercel.app/playlist/love-against-love-vietsub"
       }
     ],
     "vietnameseWatchUrl": "https://kisskh.co/Drama/Love-Against-Time--2026-/Episode-1?id=13548&ep=221353&page=0&pageSize=100",
@@ -3157,22 +3309,18 @@
     "vietnameseWatchUrls": [
       {
         "label": "Sub đẹp",
-        "url": "https://onflix.lat/phim/mua-2-tinh-yeu-noi-loan"
+        "url": "https://phim.nguonc.com/phim/tinh-yeu-noi-loan-phan-2"
       },
       {
         "label": "Sub đẹp",
-        "url": "https://phimvietsub.bar/tinh-yeu-noi-loan-phan-2-10102"
+        "url": "https://kkphim2.com/phim/tinh-yeu-noi-loan-phan-2"
       },
       {
-        "label": "Sub đẹp",
-        "url": "https://rophim1.vip/phim/tinh-yeu-noi-loan-phan-2"
-      },
-      {
-        "label": "Có sớm nhất",
+        "label": "Auto sub",
         "url": "https://kisskh.co/Drama/Badly-in-Love-Season-2?id=13560&q=true"
       }
     ],
-    "vietnameseWatchUrl": "https://onflix.lat/phim/mua-2-tinh-yeu-noi-loan",
+    "vietnameseWatchUrl": "https://phim.nguonc.com/phim/tinh-yeu-noi-loan-phan-2",
     "chineseWatchUrls": [],
     "chineseWatchUrl": "",
     "detailNotes": "",
