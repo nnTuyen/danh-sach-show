@@ -389,7 +389,9 @@ const FIXED_DOMAIN_LOGOS = {
   'rophim1.vip': './images/logo-rophim.ico',
   'mintplay-vn.vercel.app': './images/logo-mintplay.png',
   'sofaflix.hair': './images/logo-sofaflix.ico',
-  'nguonc.com': './images/logo-nguonc.png'
+  'nguonc.com': './images/logo-nguonc.png',
+  'goplay.ml': './images/logo-goplay.ico',
+  'goplay.su': './images/logo-goplay.ico'
 };
 
 function getWebsiteFaviconHtml(url) {
@@ -4680,7 +4682,7 @@ function initSheetSwipe() {
 
 // App Entry Point
 document.addEventListener('DOMContentLoaded', () => {
-  console.log('dating-hub app.js?v=20261211a');
+  console.log('dating-hub app.js?v=20261218a');
   initTheme();
   applyAdminGate();
   initFavorites();
